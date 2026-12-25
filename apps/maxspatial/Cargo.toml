@@ -1,0 +1,30 @@
+[package]
+name = "maxspatial"
+version = "0.25.0"
+edition = "2021"
+description = "Independent spatial desktop software for Rokid Max 2"
+readme = "../../README.md"
+default-run = "spatial-studio"
+
+[dependencies]
+anyhow = "1"
+bytemuck = { version = "1.21", features = ["derive"] }
+eframe = { version = "0.38.1", default-features = false, features = ["default_fonts", "wayland", "x11", "wgpu"] }
+# Feature-unify the native graphics backends used by wgpu: Metal on macOS, Vulkan on Linux.
+wgpu = { version = "29", default-features = false, features = ["std", "wgsl", "metal", "vulkan"] }
+font8x8 = "0.3"
+minifb = "0.27"
+rokid-core = { path = "../../crates/rokid-core" }
+rokid-platform = { path = "../../crates/rokid-platform" }
+
+[[bin]]
+name = "maxspatial"
+path = "src/main.rs"
+
+[[bin]]
+name = "spatial-anchor"
+path = "src/bin/spatial_anchor.rs"
+
+[[bin]]
+name = "spatial-studio"
+path = "src/bin/spatial_studio.rs"

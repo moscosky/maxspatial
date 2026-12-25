@@ -1,0 +1,19 @@
+[package]
+name = "rokid-platform"
+version = "0.24.0"
+edition = "2021"
+
+[dependencies]
+anyhow = "1"
+rokid-core = { path = "../rokid-core" }
+
+[target.'cfg(target_os = "macos")'.dependencies]
+hidapi = { version = "2.6.7", default-features = false, features = ["macos-shared-device"] }
+objc2 = "0.6.4"
+block2 = "0.6.2"
+objc2-foundation = { version = "0.3.2", features = ["NSArray", "NSString"] }
+objc2-core-media = { version = "0.3.2", features = ["CMTime", "CMSampleBuffer"] }
+objc2-screen-capture-kit = { version = "0.3.2", features = ["SCShareableContent", "SCStream", "block2", "objc2-core-media", "objc2-core-graphics"] }
+
+[target.'cfg(target_os = "linux")'.dependencies]
+hidapi = { version = "2.6.7", default-features = false, features = ["linux-native-basic-udev"] }

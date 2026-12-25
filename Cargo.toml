@@ -1,0 +1,8 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/rokid-core",
+    "crates/rokid-platform",
+    "apps/maxspatial",
+]
+default-members = ["apps/maxspatial"]
