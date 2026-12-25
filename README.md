@@ -61,9 +61,13 @@ MaxSpatial is an independent, community-developed project. It is not affiliated 
 
 The project name MaxSpatial is a working public identity and has not received formal trademark clearance. No claim is made that the name is available for registration or exclusive use.
 
-## License status
+## License
 
-**No open-source license has been selected yet.** Until a license is added, the source is not granted an open-source reuse, modification, or redistribution license. Please do not assume that public availability of the repository grants those rights. See [`LICENSE_STATUS.md`](LICENSE_STATUS.md).
+MaxSpatial's original project code is dual-licensed under **MIT OR Apache-2.0**. You may choose either license; you do not need to comply with both. See [`LICENSE-MIT`](LICENSE-MIT) and [`LICENSE-APACHE`](LICENSE-APACHE).
+
+This grant applies only to project-owned material. Third-party dependencies, trademarks, operating-system components, and any separately identified third-party material remain subject to their own terms. See [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) and [`docs/SOURCE_PROVENANCE.md`](docs/SOURCE_PROVENANCE.md).
+
+The individual copyright attribution used in this repository is **moscosky** (the maintainer's public GitHub handle). The dependency audit remains a pre-release task; see [`LICENSE_STATUS.md`](LICENSE_STATUS.md).
 
 ## Contributing
 

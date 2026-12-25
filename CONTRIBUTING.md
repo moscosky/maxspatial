@@ -27,3 +27,7 @@ cargo run --release --bin spatial-studio
 ## Pull requests
 
 Explain the user-visible change, affected platforms, tests run, and any untested behavior. For macOS private API changes, document compatibility risks and graceful failure behavior.
+
+## Licensing contributions
+
+By submitting a contribution that is intentionally accepted into MaxSpatial, you agree that your contribution is made available under the project's **MIT OR Apache-2.0** terms, unless you and the maintainer have agreed otherwise in writing. Do not submit code, documentation, or assets unless you have the right to contribute them under those terms. Identify any third-party material and its license in the pull request.

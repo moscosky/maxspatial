@@ -1,6 +1,6 @@
 # Public repository publication checklist
 
-This checklist is intentionally separate from the v0.25.0 source preparation. Do not treat this package as legally cleared for public release until the open items are completed.
+This checklist tracks remaining public-release and binary-distribution work. Items marked complete reflect the preparation performed on the supplied v0.25.0 snapshot; they are not a legal opinion or a substitute for reviewing the full Git history.
 
 ## Identity and trademark
 
@@ -13,11 +13,12 @@ This checklist is intentionally separate from the v0.25.0 source preparation. Do
 
 ## License and code provenance
 
-- [ ] Choose and add a project license. No license is included in this package.
-- [ ] Confirm authorship and redistribution rights for every source file.
+- [x] Select project license: `MIT OR Apache-2.0`; license files and Cargo metadata are prepared in this package.
+- [x] Set individual copyright attribution to `moscosky` (maintainer public GitHub handle) in `LICENSE-MIT` and `COPYRIGHT.md`.
+- [ ] Maintainer confirms authorship and redistribution rights for every source file and all historical contributions; see `docs/SOURCE_PROVENANCE.md`.
 - [ ] Review reverse-engineered protocol notes and any third-party documentation for redistribution restrictions.
-- [ ] Generate a complete resolved dependency/license inventory, including transitive Cargo crates.
-- [ ] Add required upstream notices and license texts.
+- [ ] Before distributing a release binary, generate and review the complete resolved dependency/license inventory, including transitive and target-specific Cargo crates; see `THIRD_PARTY_NOTICES.md` and `deny.toml`.
+- [ ] Before distributing a release binary, add required upstream notices and license texts.
 
 ## Technical readiness
 
